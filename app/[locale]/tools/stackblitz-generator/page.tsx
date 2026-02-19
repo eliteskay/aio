@@ -5,9 +5,9 @@ import { Code2 } from "lucide-react"
 import { startRegistration, getSessionData } from "@/app/actions/stackblitz"
 import { useTranslations } from 'next-intl'
 import { motion } from "motion/react"
-import { GeneratorSettings } from "./components/GeneratorSettings"
-import { LogsViewer } from "./components/LogsViewer"
-import { CredentialsDisplay } from "./components/CredentialsDisplay"
+import { GeneratorSettings } from "./components/generator-settings"
+import { LogsViewer } from "./components/logs-viewer"
+import { CredentialsDisplay } from "./components/credentials-display"
 
 interface LogEntry {
   type: string

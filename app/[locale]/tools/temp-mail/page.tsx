@@ -5,10 +5,10 @@ import DOMPurify from "dompurify"
 import { Mail } from "lucide-react"
 import { useTranslations, useLocale } from 'next-intl'
 import { motion } from "motion/react"
-import { EmailGenerator } from "./components/EmailGenerator"
-import { MessageList } from "./components/MessageList"
-import { MessageViewer } from "./components/MessageViewer"
-import { useTempMail } from "@/hooks/useTempMail"
+import { useTempMail } from "@/hooks/use-temp-mail"
+import { EmailGenerator } from "./components/email-generator"
+import { MessageList } from "./components/message-list"
+import { MessageViewer } from "./components/message-viewer"
 
 export default function TempMailPage() {
   const t = useTranslations('tempMail');

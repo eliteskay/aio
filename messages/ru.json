@@ -9,6 +9,11 @@
     "github": "GitHub",
     "linkedin": "LinkedIn"
   },
+  "theme": {
+    "dark": "Темная",
+    "light": "Светлая",
+    "System": "Системная"
+  },
   "home": {
     "title": "eliteskay",
     "subtitle": "Full-Stack разработчик",
@@ -22,12 +27,6 @@
       "backend": "Backend",
       "database": "Базы данных",
       "tools": "Инструменты"
-    },
-    "funFacts": {
-      "title": "Немного обо мне",
-      "fact1": "Пишу код под lo-fi и кофе",
-      "fact2": "Предпочитаю TypeScript, потому что люблю когда всё типизировано",
-      "fact3": "Считаю, что хороший код — это код, который легко удалить"
     }
   },
   "tempMail": {
@@ -138,7 +137,7 @@
     "logout": "Выйти из Bolt"
   },
   "notFound": {
-    "lostIn": "потерялись в {word}",
+    "lostIn": "вы потерялись в {word}",
     "words": {
       "space": "космосе",
       "memories": "воспоминаниях",

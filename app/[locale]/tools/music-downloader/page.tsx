@@ -27,10 +27,10 @@ import {
 } from "@/app/actions/music";
 import { useTranslations } from "next-intl";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { TrackCard } from "./components/TrackCard";
-import { ArtistCard } from "./components/ArtistCard";
-import { AlbumCard } from "./components/AlbumCard";
 import { motion, AnimatePresence } from "motion/react";
+import { TrackCard } from "./components/track-card";
+import { ArtistCard } from "./components/artist-card";
+import { AlbumCard } from "./components/album-card";
 
 interface Track {
   id: string;

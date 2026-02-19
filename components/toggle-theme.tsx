@@ -11,9 +11,11 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
+import { useTranslations } from "next-intl"
 
 export function ThemeSwitcher() {
   const { setTheme } = useTheme()
+  const t = useTranslations("theme");
 
   return (
     <DropdownMenu>
@@ -28,13 +30,13 @@ export function ThemeSwitcher() {
       />
       <DropdownMenuContent align="end" className={"space-y-1"}>
         <DropdownMenuItem className="cursor-pointer" onClick={() => setTheme("light")}>
-          <Sun/> Светлая
+          <Sun/> {t("light")}
         </DropdownMenuItem>
         <DropdownMenuItem className="cursor-pointer" onClick={() => setTheme("dark")}>
-          <Moon/> Тёмная
+          <Moon/> {t("dark")}
         </DropdownMenuItem>
         <DropdownMenuItem className="cursor-pointer" onClick={() => setTheme("system")}>
-          <Laptop/> Системная
+          <Laptop/> {t("system")}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

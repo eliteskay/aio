@@ -9,6 +9,11 @@
     "github": "GitHub",
     "linkedin": "LinkedIn"
   },
+  "theme": {
+    "dark": "Dark",
+    "light": "Light",
+    "System": "System"
+  },
   "home": {
     "title": "eliteskay",
     "subtitle": "Full-Stack Developer",
@@ -22,12 +27,6 @@
       "backend": "Backend",
       "database": "Databases",
       "tools": "Tools"
-    },
-    "funFacts": {
-      "title": "A bit about me",
-      "fact1": "Code with lo-fi and coffee",
-      "fact2": "Prefer TypeScript because I like everything typed",
-      "fact3": "Believe good code is code that's easy to delete"
     }
   },
   "tempMail": {
@@ -138,7 +137,7 @@
     "logout": "Logout from Bolt"
   },
   "notFound": {
-    "lostIn": "lost in {word}",
+    "lostIn": "yr lost in {word}",
     "words": {
       "space": "space",
       "memories": "memories",

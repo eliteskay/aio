@@ -3,7 +3,6 @@
 import { useEffect, useRef } from "react";
 import { useLoader, useFrame } from "@react-three/fiber";
 import { FBXLoader } from "three/examples/jsm/loaders/FBXLoader.js";
-import { useMouseTracking } from "@/hooks/useMouseTracking";
 import { visibleStyles } from "@/lib/3d/modelStyles";
 import {
   updateNeckRotation,
@@ -11,6 +10,7 @@ import {
   updateArmAnimation,
   updateModelVisibility,
 } from "@/lib/3d/modelAnimations";
+import { useMouseTracking } from "@/hooks/use-mouse-tracking";
 
 interface ReiModelProps {
   onLoad?: () => void;

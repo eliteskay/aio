@@ -18,7 +18,7 @@ import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
 
-const Scene3D = dynamic(() => import("@/components/3d/Scene3D"), {
+const Scene3D = dynamic(() => import("@/components/3d/scene-3d"), {
   ssr: false,
 });
 

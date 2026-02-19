@@ -43,7 +43,11 @@ export function AppSidebar() {
   ];
 
   const socialLinks = [
-    { title: t("github"), url: "https://github.com/eliteskay/aio", icon: Github },
+    {
+      title: t("github"),
+      url: "https://github.com/eliteskay/aio",
+      icon: Github,
+    },
   ];
 
   return (
@@ -57,8 +61,7 @@ export function AppSidebar() {
           <SidebarGroupContent>
             <SidebarMenu>
               {aboutItems.map((item) => {
-                const isActive =
-                  pathname === item.url || pathname === "";
+                const isActive = pathname === item.url || pathname === "";
                 return (
                   <SidebarMenuItem key={item.title}>
                     <SidebarMenuButton
@@ -103,31 +106,27 @@ export function AppSidebar() {
       </SidebarContent>
 
       <SidebarFooter className="border-sidebar-border border-t">
-        <SidebarGroup>
-          <SidebarGroupContent>
-            <SidebarMenu>
-              {socialLinks.map((link) => (
-                <SidebarMenuItem key={link.title}>
-                  <SidebarMenuButton
-                    className="transition-all duration-300"
-                    isActive={pathname === link.url}
-                    render={(props) => (
-                      <a
-                        {...props}
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      />
-                    )}
-                  >
-                    <link.icon />
-                    <span>{link.title}</span>
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              ))}
-            </SidebarMenu>
-          </SidebarGroupContent>
-        </SidebarGroup>
+        <SidebarMenu>
+          {socialLinks.map((link) => (
+            <SidebarMenuItem key={link.title}>
+              <SidebarMenuButton
+                className="transition-all duration-300"
+                isActive={pathname === link.url}
+                render={(props) => (
+                  <a
+                    {...props}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  />
+                )}
+              >
+                <link.icon />
+                <span>{link.title}</span>
+              </SidebarMenuButton>
+            </SidebarMenuItem>
+          ))}
+        </SidebarMenu>
       </SidebarFooter>
     </Sidebar>
   );

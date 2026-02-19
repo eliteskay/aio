@@ -8,10 +8,10 @@ import {
   Vignette,
   DepthOfField,
 } from "@react-three/postprocessing";
-import ReiModel from "./ReiModel";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { EdgeBlurEffect } from "./EdgeBlurEffect";
-import { LightingSetup } from "./components/LightingSetup";
+import { EdgeBlurEffect } from "./edge-blur-effects";
+import { LightingSetup } from "./components/lightning-setup";
+import ReiModel from "./rei-model";
 
 function EdgeBlur({ strength = 0.7 }) {
   const effect = useMemo(() => new EdgeBlurEffect({ strength }), [strength]);

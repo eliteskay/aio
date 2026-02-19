@@ -3,10 +3,11 @@
 import { Download } from "lucide-react";
 import { useTranslations } from 'next-intl';
 import { motion } from "motion/react";
-import { VideoSearch } from "./components/VideoSearch";
-import { VideoInfo } from "./components/VideoInfo";
-import { FormatSelector } from "./components/FormatSelector";
-import { useYouTubeDownloader } from "@/hooks/useYouTubeDownloader";
+import { useYouTubeDownloader } from "@/hooks/use-youtube-downloader";
+import { VideoSearch } from "./components/video-search";
+import { VideoInfo } from "./components/video-info";
+import { FormatSelector } from "./components/format-selector";
+
 
 export default function YouTubeDownloaderPage() {
   const t = useTranslations('youtubeDownloader');

@@ -3,10 +3,12 @@
 import { useState, useRef, useEffect } from "react";
 import { motion, useAnimation } from "motion/react";
 import { useSidebar } from "@/components/ui/sidebar";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 export function SidebarLogo() {
+  const isMobile = useIsMobile();
   const { state } = useSidebar();
-  const isCollapsed = state === "collapsed";
+  const isCollapsed = state === "collapsed" && isMobile === false;
   const controls = useAnimation();
   const [clickCount, setClickCount] = useState<number>(0);
   const clickTimeoutRef = useRef<NodeJS.Timeout | undefined>(undefined);
