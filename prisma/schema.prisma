@@ -1,0 +1,42 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Account {
+  id               Int       @id @default(autoincrement())
+  sessionId        String?
+  username         String
+  email            String
+  password         String
+  fingerprint      String
+  csrfToken        String?
+  cookies          String?
+  confirmationUrl  String?
+  isConfirmed      Boolean   @default(false)
+  isPreGenerated   Boolean   @default(false)
+  isUsed           Boolean   @default(false)
+  createdAt        DateTime  @default(now())
+  usedAt           DateTime?
+
+  @@index([isPreGenerated, isUsed, isConfirmed])
+  @@index([isUsed, isPreGenerated])
+  @@index([sessionId])
+}
+
+model Message {
+  id           Int      @id @default(autoincrement())
+  toAddress    String
+  fromAddress  String
+  subject      String
+  content      String
+  contentHtml  String
+  createdAt    DateTime @default(now())
+
+  @@index([toAddress])
+  @@index([createdAt])
+}

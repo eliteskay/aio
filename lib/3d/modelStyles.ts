@@ -1,0 +1,18 @@
+export const visibleStyles: Record<string, boolean> = {
+  REI_EYES: true,
+  REI_BRA: false,
+  REI_PANTIES: false,
+  REI_SCHOOL_SHIRT: false,
+  REI_SCHOOL_SOCK: false,
+  REI_BODY: true,
+  REI_SUIT: true,
+  REI_EYEBROWS: true,
+  REI_PUSSY_HAIR: false,
+  REI_HAIR: true,
+  REI_HAIR_CLIPS: true,
+  REI_SHORTPANTS: false,
+  REI_SCHOOL_SHOES: false,
+  REI_SANDALS: false,
+  REI_BAGGY_SHIRT: false,
+  REI_SCHOOL_SKIRT: false,
+};
