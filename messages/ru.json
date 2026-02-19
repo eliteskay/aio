@@ -12,7 +12,7 @@
   "theme": {
     "dark": "Темная",
     "light": "Светлая",
-    "System": "Системная"
+    "system": "Системная"
   },
   "home": {
     "title": "eliteskay",
