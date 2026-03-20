@@ -27,7 +27,7 @@ export function MessageViewer({ sanitizedContent, t }: MessageViewerProps) {
       </CardHeader>
       <CardContent>
         {sanitizedContent ? (
-          <ScrollArea className="h-[600px]">
+          <ScrollArea className="h-[600px] select-auto! normal-case!">
             <div className="space-y-4">
               <div>
                 <p className="text-sm font-medium text-muted-foreground">{t('subject')}</p>

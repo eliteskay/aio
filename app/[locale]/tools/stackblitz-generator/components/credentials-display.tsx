@@ -34,7 +34,7 @@ export function CredentialsDisplay({
         <CardTitle>{t('credentials')}</CardTitle>
         <CardDescription>{t('saveCredentials')}</CardDescription>
       </CardHeader>
-      <CardContent className="space-y-4">
+      <CardContent className="space-y-4 select-auto! normal-case!">
         <div className="space-y-3">
           <div className="flex justify-between items-center">
             <span className="text-sm font-medium text-muted-foreground">{t('username')}</span>
